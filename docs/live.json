@@ -1,16 +1,8 @@
 {
- "fetched_at": "2026-11-29T02:52:02+05:30",
+ "fetched_at": "2026-11-29T07:56:44+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "12971": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 19:10"
-  },
-  "22939": {
+  "22923": {
    "delay": null,
    "at": null,
    "age": null,
@@ -18,31 +10,23 @@
    "source": null,
    "note": "Incorrect Start Day"
   },
-  "14311": {
+  "69186": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Incorrect Start Day"
+   "note": "Awaiting Update"
   },
-  "20937": {
+  "11464": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "no live data"
+   "note": "Train starts at 14:00"
   },
-  "20908": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
-  },
-  "22958": {
+  "16613": {
    "delay": null,
    "at": null,
    "age": null,
@@ -50,7 +34,7 @@
    "source": null,
    "note": "no live data"
   },
-  "22945": {
+  "19107": {
    "delay": null,
    "at": null,
    "age": null,
@@ -58,7 +42,7 @@
    "source": null,
    "note": "no live data"
   },
-  "22925": {
+  "22960": {
    "delay": null,
    "at": null,
    "age": null,
@@ -66,15 +50,7 @@
    "source": null,
    "note": "no live data"
   },
-  "12906": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
-  },
-  "19016": {
+  "19119": {
    "delay": null,
    "at": null,
    "age": null,
