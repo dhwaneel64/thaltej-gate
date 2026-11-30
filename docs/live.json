@@ -1,46 +1,78 @@
 {
- "fetched_at": "2026-11-30T15:26:00+05:30",
+ "fetched_at": "2026-12-01T04:39:22+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "11465": {
-   "delay": 8.0,
-   "at": "THAN",
-   "age": 1,
-   "run_date": "2026-11-30",
-   "source": "railyatri",
-   "note": ""
-  },
-  "94801": {
+  "19270": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 17:30"
+   "note": "Incorrect Start Day"
   },
-  "22959": {
+  "22958": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 15:50"
+   "note": "Train starts at 21:50"
   },
-  "69185": {
+  "22945": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 20:05"
+   "note": "Train starts at 21:05"
   },
-  "19218": {
-   "delay": 0.0,
-   "at": "BKNG",
-   "age": 5,
-   "run_date": "2026-11-30",
-   "source": "railyatri",
-   "note": ""
+  "19016": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "19560": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "11092": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "22923": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "69186": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "11466": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   }
  }
 }
