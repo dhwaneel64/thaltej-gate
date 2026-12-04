@@ -1,43 +1,107 @@
 {
- "fetched_at": "2026-12-04T13:40:18+05:30",
+ "fetched_at": "2026-12-04T22:29:33+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "12755": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Incorrect Start Day"
-  },
-  "15668": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Incorrect Start Day"
-  },
-  "16335": {
-   "delay": 24.0,
-   "at": "VSV",
-   "age": 1,
+  "22957": {
+   "delay": 4.0,
+   "at": "GGM",
+   "age": -1,
    "run_date": "2026-12-04",
    "source": "railyatri",
    "note": ""
   },
-  "19120": {
+  "22926": {
+   "delay": 4.0,
+   "at": "WSE",
+   "age": 0,
+   "run_date": "2026-12-04",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19217": {
+   "delay": 9.0,
+   "at": "ADI",
+   "age": 10,
+   "run_date": "2026-12-04",
+   "source": "railyatri",
+   "note": ""
+  },
+  "12972": {
+   "delay": 3.0,
+   "at": "VGDC",
+   "age": 8,
+   "run_date": "2026-12-04",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22951": {
    "delay": 0.0,
-   "at": "KXZ",
-   "age": -1,
+   "at": "VTA",
+   "age": 0,
    "run_date": "2026-12-04",
    "source": "railyatri",
    "note": ""
   },
-  "12949": {
-   "delay": 2.0,
+  "20907": {
+   "delay": 9.0,
+   "at": "ANND",
+   "age": 0,
+   "run_date": "2026-12-04",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22989": {
+   "delay": 0.0,
+   "at": "BJW",
+   "age": 0,
+   "run_date": "2026-12-04",
+   "source": "railyatri",
+   "note": ""
+  },
+  "20803": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Incorrect Start Day"
+  },
+  "22924": {
+   "delay": 6.0,
    "at": "KHC",
-   "age": -1,
+   "age": 8,
+   "run_date": "2026-12-04",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19256": {
+   "delay": 11.0,
+   "at": "LTD",
+   "age": 0,
+   "run_date": "2026-12-04",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19559": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Incorrect Start Day"
+  },
+  "22955": {
+   "delay": 3.0,
+   "at": "SYN",
+   "age": 14,
+   "run_date": "2026-12-04",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22956": {
+   "delay": 12.0,
+   "at": "BMSB",
+   "age": 7,
    "run_date": "2026-12-04",
    "source": "railyatri",
    "note": ""
