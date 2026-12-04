@@ -1,44 +1,44 @@
 {
- "fetched_at": "2026-12-03T18:05:57+05:30",
+ "fetched_at": "2026-12-04T13:40:18+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "22959": {
-   "delay": 10.0,
-   "at": "SBTF",
-   "age": 4,
-   "run_date": "2026-12-03",
-   "source": "railyatri",
-   "note": ""
-  },
-  "69185": {
+  "12755": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 20:05"
+   "note": "Incorrect Start Day"
   },
-  "19218": {
-   "delay": 7.0,
-   "at": "LPR",
-   "age": 0,
-   "run_date": "2026-12-03",
+  "15668": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Incorrect Start Day"
+  },
+  "16335": {
+   "delay": 24.0,
+   "at": "VSV",
+   "age": 1,
+   "run_date": "2026-12-04",
    "source": "railyatri",
    "note": ""
   },
-  "22946": {
+  "19120": {
    "delay": 0.0,
-   "at": "BRGP",
-   "age": 0,
-   "run_date": "2026-12-03",
+   "at": "KXZ",
+   "age": -1,
+   "run_date": "2026-12-04",
    "source": "railyatri",
    "note": ""
   },
-  "19015": {
-   "delay": 0.0,
-   "at": "VS",
-   "age": 14,
-   "run_date": "2026-12-03",
+  "12949": {
+   "delay": 2.0,
+   "at": "KHC",
+   "age": -1,
+   "run_date": "2026-12-04",
    "source": "railyatri",
    "note": ""
   }
