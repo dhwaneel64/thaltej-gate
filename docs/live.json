@@ -1,35 +1,43 @@
 {
- "fetched_at": "2026-12-05T11:33:36+05:30",
+ "fetched_at": "2026-12-05T21:06:55+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "12473": {
-   "delay": 8.0,
-   "at": "HVD",
-   "age": 0,
-   "run_date": "2026-12-05",
-   "source": "railyatri",
-   "note": ""
-  },
-  "16614": {
+  "22957": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Incorrect Start Day"
+   "note": "Train starts at 21:45"
   },
-  "16337": {
-   "delay": 6.0,
-   "at": "KHC",
-   "age": 10,
+  "22926": {
+   "delay": 1.0,
+   "at": "CJR",
+   "age": 0,
    "run_date": "2026-12-05",
    "source": "railyatri",
    "note": ""
   },
-  "19120": {
-   "delay": 17.0,
-   "at": "BKNG",
-   "age": 8,
+  "19217": {
+   "delay": 6.0,
+   "at": "KBRV",
+   "age": 0,
+   "run_date": "2026-12-05",
+   "source": "railyatri",
+   "note": ""
+  },
+  "12972": {
+   "delay": 19.0,
+   "at": "RUR",
+   "age": 33,
+   "run_date": "2026-12-05",
+   "source": "railyatri",
+   "note": ""
+  },
+  "20907": {
+   "delay": 9.0,
+   "at": "VRE",
+   "age": 18,
    "run_date": "2026-12-05",
    "source": "railyatri",
    "note": ""
