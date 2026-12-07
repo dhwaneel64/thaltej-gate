@@ -1,62 +1,62 @@
 {
- "fetched_at": "2026-12-07T07:45:29+05:30",
+ "fetched_at": "2026-12-07T17:24:30+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "69186": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Awaiting Update"
-  },
-  "11464": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Incorrect Start Day"
-  },
-  "22717": {
-   "delay": 17.0,
-   "at": "CJR",
-   "age": 28,
+  "11465": {
+   "delay": 0.0,
+   "at": "VCN",
+   "age": 0,
    "run_date": "2026-12-07",
    "source": "railyatri",
    "note": ""
   },
-  "20936": {
+  "94801": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Incorrect Start Day"
+   "note": "Train starts at 17:30"
   },
-  "22960": {
-   "delay": 45.0,
-   "at": "WKRC",
-   "age": 16,
+  "22959": {
+   "delay": 0.0,
+   "at": "KKEC",
+   "age": 0,
    "run_date": "2026-12-07",
    "source": "railyatri",
    "note": ""
   },
-  "94802": {
-   "delay": 24.0,
-   "at": "SRBR",
-   "age": -1,
-   "run_date": "2026-12-07",
-   "source": "railyatri",
-   "note": ""
-  },
-  "19119": {
+  "69185": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 10:20"
+   "note": "Train starts at 20:05"
+  },
+  "19218": {
+   "delay": 20.0,
+   "at": "MOL",
+   "age": 13,
+   "run_date": "2026-12-07",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22946": {
+   "delay": 19.0,
+   "at": "THAN",
+   "age": 5,
+   "run_date": "2026-12-07",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19015": {
+   "delay": 16.0,
+   "at": "PLJ",
+   "age": 13,
+   "run_date": "2026-12-07",
+   "source": "railyatri",
+   "note": ""
   }
  }
 }
