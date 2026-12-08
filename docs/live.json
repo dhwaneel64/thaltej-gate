@@ -1,78 +1,70 @@
 {
- "fetched_at": "2026-12-08T17:37:37+05:30",
+ "fetched_at": "2026-12-09T05:02:04+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "11463": {
-   "delay": 6.0,
-   "at": "CE",
-   "age": 3,
-   "run_date": "2026-12-08",
-   "source": "railyatri",
-   "note": ""
-  },
-  "94801": {
+  "22958": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Awaiting Update"
+   "note": "Train starts at 21:50"
   },
-  "22959": {
-   "delay": 0.0,
-   "at": "ADI",
-   "age": 17,
-   "run_date": "2026-12-08",
-   "source": "railyatri",
-   "note": ""
-  },
-  "22938": {
+  "22945": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Incorrect Start Day"
+   "note": "Train starts at 21:05"
   },
-  "19567": {
+  "22925": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Incorrect Start Day"
+   "note": "Train starts at 06:15"
   },
-  "69185": {
+  "19016": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 20:05"
+   "note": "no live data"
   },
-  "19218": {
-   "delay": 0.0,
-   "at": "SUNR",
-   "age": 7,
-   "run_date": "2026-12-08",
-   "source": "railyatri",
-   "note": ""
+  "16334": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   },
-  "22946": {
-   "delay": 3.0,
-   "at": "RA",
-   "age": 18,
-   "run_date": "2026-12-08",
-   "source": "railyatri",
-   "note": ""
+  "69186": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   },
-  "19015": {
-   "delay": 4.0,
-   "at": "VRM",
-   "age": 1,
-   "run_date": "2026-12-08",
-   "source": "railyatri",
-   "note": ""
+  "11464": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "22717": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   }
  }
 }
