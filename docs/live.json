@@ -1,46 +1,70 @@
 {
- "fetched_at": "2026-12-09T13:27:18+05:30",
+ "fetched_at": "2026-12-10T04:44:22+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "12477": {
-   "delay": 8.0,
-   "at": "VCN",
-   "age": 0,
-   "run_date": "2026-12-09",
-   "source": "railyatri",
-   "note": ""
-  },
-  "22718": {
+  "22958": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Incorrect Start Day"
+   "note": "Train starts at 21:50"
   },
-  "15636": {
+  "22945": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Incorrect Start Day"
+   "note": "Train starts at 21:05"
   },
-  "19120": {
-   "delay": 9.0,
-   "at": "DXR",
-   "age": 16,
-   "run_date": "2026-12-09",
-   "source": "railyatri",
-   "note": ""
+  "22925": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Train starts at 06:15"
   },
-  "12905": {
-   "delay": 0.0,
-   "at": "RJT",
-   "age": 7,
-   "run_date": "2026-12-09",
-   "source": "railyatri",
-   "note": ""
+  "22906": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "19016": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "16336": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "69186": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "11464": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   }
  }
 }
