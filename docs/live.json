@@ -1,62 +1,38 @@
 {
- "fetched_at": "2026-12-10T16:49:54+05:30",
+ "fetched_at": "2026-12-11T10:04:38+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "12905": {
-   "delay": 10.0,
+  "94802": {
+   "delay": 22.0,
    "at": "CE",
-   "age": 0,
-   "run_date": "2026-12-10",
+   "age": -1,
+   "run_date": "2026-12-11",
    "source": "railyatri",
    "note": ""
   },
-  "11463": {
-   "delay": 0.0,
-   "at": "VG",
-   "age": 7,
-   "run_date": "2026-12-10",
-   "source": "railyatri",
-   "note": ""
-  },
-  "94801": {
+  "19119": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 17:30"
+   "note": "Train starts at 10:20"
   },
-  "22959": {
-   "delay": 14.0,
-   "at": "ND",
-   "age": 0,
-   "run_date": "2026-12-10",
-   "source": "railyatri",
-   "note": ""
-  },
-  "69185": {
+  "12474": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 20:05"
+   "note": "Incorrect Start Day"
   },
-  "19218": {
-   "delay": 18.0,
-   "at": "THAN",
-   "age": 2,
-   "run_date": "2026-12-10",
-   "source": "railyatri",
-   "note": ""
-  },
-  "22946": {
-   "delay": 8.0,
-   "at": "WKR",
-   "age": 0,
-   "run_date": "2026-12-10",
-   "source": "railyatri",
-   "note": ""
+  "12755": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Incorrect Start Day"
   }
  }
 }
