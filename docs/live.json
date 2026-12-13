@@ -1,54 +1,94 @@
 {
- "fetched_at": "2026-12-13T08:36:41+05:30",
+ "fetched_at": "2026-12-13T23:09:36+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "69186": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Awaiting Update"
-  },
-  "11464": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 14:00"
-  },
-  "16613": {
-   "delay": 2.0,
-   "at": "VCN",
+  "12972": {
+   "delay": 0.0,
+   "at": "ABD",
    "age": 0,
    "run_date": "2026-12-13",
    "source": "railyatri",
    "note": ""
   },
-  "19107": {
-   "delay": 7.0,
-   "at": "VG",
-   "age": 4,
-   "run_date": "2026-12-13",
-   "source": "railyatri",
-   "note": ""
-  },
-  "22960": {
-   "delay": 7.0,
-   "at": "BRGP",
-   "age": 0,
-   "run_date": "2026-12-13",
-   "source": "railyatri",
-   "note": ""
-  },
-  "19119": {
+  "22970": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 10:20"
+   "note": "Incorrect Start Day"
+  },
+  "20907": {
+   "delay": 0.0,
+   "at": "VTA",
+   "age": 1,
+   "run_date": "2026-12-13",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22974": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Incorrect Start Day"
+  },
+  "22924": {
+   "delay": 7.0,
+   "at": "RA",
+   "age": -1,
+   "run_date": "2026-12-13",
+   "source": "railyatri",
+   "note": ""
+  },
+  "16733": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Incorrect Start Day"
+  },
+  "19256": {
+   "delay": 27.0,
+   "at": "KDI",
+   "age": 1,
+   "run_date": "2026-12-13",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19255": {
+   "delay": 0.0,
+   "at": "VS",
+   "age": 2,
+   "run_date": "2026-12-13",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22955": {
+   "delay": 14.0,
+   "at": "VRE",
+   "age": 1,
+   "run_date": "2026-12-13",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22956": {
+   "delay": 26.0,
+   "at": "VONB",
+   "age": 6,
+   "run_date": "2026-12-13",
+   "source": "railyatri",
+   "note": ""
+  },
+  "12971": {
+   "delay": 4.0,
+   "at": "UDN",
+   "age": 6,
+   "run_date": "2026-12-13",
+   "source": "railyatri",
+   "note": ""
   }
  }
 }
