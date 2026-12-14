@@ -1,92 +1,28 @@
 {
- "fetched_at": "2026-12-13T23:09:36+05:30",
+ "fetched_at": "2026-12-14T12:41:37+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "12972": {
+  "12478": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Incorrect Start Day"
+  },
+  "16337": {
    "delay": 0.0,
-   "at": "ABD",
+   "at": "CJR",
    "age": 0,
-   "run_date": "2026-12-13",
+   "run_date": "2026-12-14",
    "source": "railyatri",
    "note": ""
   },
-  "22970": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Incorrect Start Day"
-  },
-  "20907": {
-   "delay": 0.0,
-   "at": "VTA",
-   "age": 1,
-   "run_date": "2026-12-13",
-   "source": "railyatri",
-   "note": ""
-  },
-  "22974": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Incorrect Start Day"
-  },
-  "22924": {
-   "delay": 7.0,
-   "at": "RA",
-   "age": -1,
-   "run_date": "2026-12-13",
-   "source": "railyatri",
-   "note": ""
-  },
-  "16733": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Incorrect Start Day"
-  },
-  "19256": {
-   "delay": 27.0,
-   "at": "KDI",
-   "age": 1,
-   "run_date": "2026-12-13",
-   "source": "railyatri",
-   "note": ""
-  },
-  "19255": {
-   "delay": 0.0,
-   "at": "VS",
+  "19120": {
+   "delay": 16.0,
+   "at": "THAN",
    "age": 2,
-   "run_date": "2026-12-13",
-   "source": "railyatri",
-   "note": ""
-  },
-  "22955": {
-   "delay": 14.0,
-   "at": "VRE",
-   "age": 1,
-   "run_date": "2026-12-13",
-   "source": "railyatri",
-   "note": ""
-  },
-  "22956": {
-   "delay": 26.0,
-   "at": "VONB",
-   "age": 6,
-   "run_date": "2026-12-13",
-   "source": "railyatri",
-   "note": ""
-  },
-  "12971": {
-   "delay": 4.0,
-   "at": "UDN",
-   "age": 6,
-   "run_date": "2026-12-13",
+   "run_date": "2026-12-14",
    "source": "railyatri",
    "note": ""
   }
