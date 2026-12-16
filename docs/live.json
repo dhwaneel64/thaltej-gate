@@ -1,62 +1,78 @@
 {
- "fetched_at": "2026-12-16T05:21:00+05:30",
+ "fetched_at": "2026-12-16T16:30:25+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "22945": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 21:05"
+  "12905": {
+   "delay": 4.0,
+   "at": "JKA",
+   "age": 1,
+   "run_date": "2026-12-16",
+   "source": "railyatri",
+   "note": ""
   },
-  "22925": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 06:15"
+  "11463": {
+   "delay": 0.0,
+   "at": "BMM",
+   "age": 1,
+   "run_date": "2026-12-16",
+   "source": "railyatri",
+   "note": ""
   },
-  "19016": {
+  "94801": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 22:40"
+   "note": "Train starts at 17:30"
   },
-  "16334": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
+  "22973": {
+   "delay": 28.0,
+   "at": "SUK",
+   "age": 0,
+   "run_date": "2026-12-16",
+   "source": "railyatri",
+   "note": ""
   },
-  "69186": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
+  "22959": {
+   "delay": 12.0,
+   "at": "ANND",
+   "age": 7,
+   "run_date": "2026-12-16",
+   "source": "railyatri",
+   "note": ""
   },
-  "11464": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
+  "11091": {
+   "delay": 20.0,
+   "at": "SRBR",
+   "age": 17,
+   "run_date": "2026-12-16",
+   "source": "railyatri",
+   "note": ""
   },
-  "22717": {
+  "69185": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "no live data"
+   "note": "Train starts at 20:05"
+  },
+  "19218": {
+   "delay": 7.0,
+   "at": "DL",
+   "age": -1,
+   "run_date": "2026-12-16",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22946": {
+   "delay": 3.0,
+   "at": "AXA",
+   "age": 0,
+   "run_date": "2026-12-16",
+   "source": "railyatri",
+   "note": ""
   }
  }
 }
