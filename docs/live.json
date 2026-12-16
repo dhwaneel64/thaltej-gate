@@ -1,78 +1,78 @@
 {
- "fetched_at": "2026-12-16T16:30:25+05:30",
+ "fetched_at": "2026-12-17T01:46:59+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "12905": {
-   "delay": 4.0,
-   "at": "JKA",
-   "age": 1,
-   "run_date": "2026-12-16",
-   "source": "railyatri",
-   "note": ""
-  },
-  "11463": {
-   "delay": 0.0,
-   "at": "BMM",
-   "age": 1,
-   "run_date": "2026-12-16",
-   "source": "railyatri",
-   "note": ""
-  },
-  "94801": {
+  "19256": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 17:30"
+   "note": "Incorrect Start Day"
   },
-  "22973": {
-   "delay": 28.0,
-   "at": "SUK",
-   "age": 0,
-   "run_date": "2026-12-16",
-   "source": "railyatri",
-   "note": ""
-  },
-  "22959": {
-   "delay": 12.0,
-   "at": "ANND",
-   "age": 7,
-   "run_date": "2026-12-16",
-   "source": "railyatri",
-   "note": ""
-  },
-  "11091": {
-   "delay": 20.0,
-   "at": "SRBR",
-   "age": 17,
-   "run_date": "2026-12-16",
-   "source": "railyatri",
-   "note": ""
-  },
-  "69185": {
+  "22955": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 20:05"
+   "note": "Important Alert"
   },
-  "19218": {
-   "delay": 7.0,
-   "at": "DL",
-   "age": -1,
-   "run_date": "2026-12-16",
-   "source": "railyatri",
-   "note": ""
+  "22956": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Train starts at 20:25"
   },
-  "22946": {
-   "delay": 3.0,
-   "at": "AXA",
-   "age": 0,
-   "run_date": "2026-12-16",
-   "source": "railyatri",
-   "note": ""
+  "22908": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "12971": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "20820": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "20908": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "22958": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "22945": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   }
  }
 }
