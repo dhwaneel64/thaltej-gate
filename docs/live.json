@@ -1,78 +1,94 @@
 {
- "fetched_at": "2026-12-18T20:50:41+05:30",
+ "fetched_at": "2026-12-19T01:26:12+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "15635": {
-   "delay": 1.0,
-   "at": "WSE",
-   "age": -1,
-   "run_date": "2026-12-18",
-   "source": "railyatri",
-   "note": ""
-  },
-  "19015": {
-   "delay": 12.0,
-   "at": "SBT",
-   "age": 5,
-   "run_date": "2026-12-18",
-   "source": "railyatri",
-   "note": ""
-  },
-  "14312": {
-   "delay": 48.0,
-   "at": "SUK",
-   "age": 6,
-   "run_date": "2026-12-18",
-   "source": "railyatri",
-   "note": ""
-  },
-  "22957": {
+  "22924": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 21:45"
+   "note": "Incorrect Start Day"
   },
-  "22926": {
-   "delay": 6.0,
-   "at": "VD",
-   "age": 0,
-   "run_date": "2026-12-18",
-   "source": "railyatri",
-   "note": ""
+  "19256": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Incorrect Start Day"
   },
-  "19217": {
-   "delay": 2.0,
-   "at": "VXD",
-   "age": 0,
-   "run_date": "2026-12-18",
-   "source": "railyatri",
-   "note": ""
+  "19559": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Incorrect Start Day"
   },
-  "12972": {
-   "delay": 18.0,
-   "at": "CDA",
-   "age": 2,
-   "run_date": "2026-12-18",
-   "source": "railyatri",
-   "note": ""
+  "22955": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   },
-  "22951": {
-   "delay": 8.0,
-   "at": "VS",
-   "age": 6,
-   "run_date": "2026-12-18",
-   "source": "railyatri",
-   "note": ""
+  "22956": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   },
-  "20907": {
-   "delay": 23.0,
-   "at": "BH",
-   "age": 10,
-   "run_date": "2026-12-18",
-   "source": "railyatri",
-   "note": ""
+  "12971": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "12942": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "19269": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "20908": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "22907": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "22958": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   }
  }
 }
