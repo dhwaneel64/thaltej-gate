@@ -1,70 +1,78 @@
 {
- "fetched_at": "2026-12-18T14:07:11+05:30",
+ "fetched_at": "2026-12-18T20:50:41+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "12755": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Incorrect Start Day"
-  },
-  "15668": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Incorrect Start Day"
-  },
-  "16335": {
-   "delay": 21.0,
-   "at": "SADL",
-   "age": 1,
-   "run_date": "2026-12-18",
-   "source": "railyatri",
-   "note": ""
-  },
-  "19120": {
-   "delay": 0.0,
-   "at": "KHRS",
-   "age": 0,
-   "run_date": "2026-12-18",
-   "source": "railyatri",
-   "note": ""
-  },
-  "12949": {
+  "15635": {
    "delay": 1.0,
-   "at": "WKR",
-   "age": 6,
+   "at": "WSE",
+   "age": -1,
    "run_date": "2026-12-18",
    "source": "railyatri",
    "note": ""
   },
-  "11463": {
-   "delay": 3.0,
-   "at": "RJT",
+  "19015": {
+   "delay": 12.0,
+   "at": "SBT",
    "age": 5,
    "run_date": "2026-12-18",
    "source": "railyatri",
    "note": ""
   },
-  "94801": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 17:30"
+  "14312": {
+   "delay": 48.0,
+   "at": "SUK",
+   "age": 6,
+   "run_date": "2026-12-18",
+   "source": "railyatri",
+   "note": ""
   },
-  "22959": {
+  "22957": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 15:50"
+   "note": "Train starts at 21:45"
+  },
+  "22926": {
+   "delay": 6.0,
+   "at": "VD",
+   "age": 0,
+   "run_date": "2026-12-18",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19217": {
+   "delay": 2.0,
+   "at": "VXD",
+   "age": 0,
+   "run_date": "2026-12-18",
+   "source": "railyatri",
+   "note": ""
+  },
+  "12972": {
+   "delay": 18.0,
+   "at": "CDA",
+   "age": 2,
+   "run_date": "2026-12-18",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22951": {
+   "delay": 8.0,
+   "at": "VS",
+   "age": 6,
+   "run_date": "2026-12-18",
+   "source": "railyatri",
+   "note": ""
+  },
+  "20907": {
+   "delay": 23.0,
+   "at": "BH",
+   "age": 10,
+   "run_date": "2026-12-18",
+   "source": "railyatri",
+   "note": ""
   }
  }
 }
