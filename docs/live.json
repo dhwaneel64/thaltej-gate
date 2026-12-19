@@ -1,46 +1,14 @@
 {
- "fetched_at": "2026-12-19T04:53:33+05:30",
+ "fetched_at": "2026-12-19T07:56:57+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "22958": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 21:50"
-  },
-  "22945": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 21:05"
-  },
-  "22925": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 06:15"
-  },
-  "19016": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
-  },
   "69186": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
+   "delay": 0.0,
+   "at": "UJN",
+   "age": 133,
+   "run_date": "2026-12-19",
+   "source": "railyatri",
+   "note": ""
   },
   "11466": {
    "delay": null,
@@ -48,15 +16,39 @@
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "no live data"
+   "note": "Incorrect Start Day"
   },
   "12756": {
+   "delay": 14.0,
+   "at": "KXZ",
+   "age": 10,
+   "run_date": "2026-12-19",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22960": {
+   "delay": 20.0,
+   "at": "MOL",
+   "age": 1,
+   "run_date": "2026-12-19",
+   "source": "railyatri",
+   "note": ""
+  },
+  "94802": {
+   "delay": 18.0,
+   "at": "MALB",
+   "age": 0,
+   "run_date": "2026-12-19",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19119": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "no live data"
+   "note": "Train starts at 10:20"
   }
  }
 }
