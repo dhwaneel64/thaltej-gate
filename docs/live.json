@@ -1,35 +1,59 @@
 {
- "fetched_at": "2026-12-19T13:52:41+05:30",
+ "fetched_at": "2026-12-19T19:57:25+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "16614": {
+  "15667": {
+   "delay": 4.0,
+   "at": "SR",
+   "age": 2,
+   "run_date": "2026-12-19",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19015": {
+   "delay": 49.0,
+   "at": "ANND",
+   "age": 23,
+   "run_date": "2026-12-19",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22957": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Incorrect Start Day"
+   "note": "Train starts at 21:45"
   },
-  "16337": {
+  "22926": {
+   "delay": 3.0,
+   "at": "RJT",
+   "age": 10,
+   "run_date": "2026-12-19",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19217": {
    "delay": 0.0,
-   "at": "VNRD",
+   "at": "VRM",
+   "age": 1,
+   "run_date": "2026-12-19",
+   "source": "railyatri",
+   "note": ""
+  },
+  "12972": {
+   "delay": 14.0,
+   "at": "NGA",
    "age": 0,
    "run_date": "2026-12-19",
    "source": "railyatri",
    "note": ""
   },
-  "19120": {
-   "delay": 0.0,
-   "at": "LPR",
-   "age": -1,
-   "run_date": "2026-12-19",
-   "source": "railyatri",
-   "note": ""
-  },
-  "11465": {
-   "delay": 0.0,
-   "at": "BKNG",
-   "age": 17,
+  "20907": {
+   "delay": 13.0,
+   "at": "KIM",
+   "age": 0,
    "run_date": "2026-12-19",
    "source": "railyatri",
    "note": ""
