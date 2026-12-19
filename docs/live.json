@@ -1,62 +1,78 @@
 {
- "fetched_at": "2026-12-19T19:57:25+05:30",
+ "fetched_at": "2026-12-20T00:11:26+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "15667": {
-   "delay": 4.0,
-   "at": "SR",
-   "age": 2,
-   "run_date": "2026-12-19",
-   "source": "railyatri",
-   "note": ""
-  },
-  "19015": {
-   "delay": 49.0,
-   "at": "ANND",
-   "age": 23,
-   "run_date": "2026-12-19",
-   "source": "railyatri",
-   "note": ""
-  },
-  "22957": {
+  "20907": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 21:45"
+   "note": "Train starts at 15:15"
   },
-  "22926": {
-   "delay": 3.0,
-   "at": "RJT",
-   "age": 10,
-   "run_date": "2026-12-19",
-   "source": "railyatri",
-   "note": ""
+  "22990": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Incorrect Start Day"
   },
-  "19217": {
-   "delay": 0.0,
-   "at": "VRM",
-   "age": 1,
-   "run_date": "2026-12-19",
-   "source": "railyatri",
-   "note": ""
+  "19255": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Train starts at 21:30"
   },
-  "12972": {
-   "delay": 14.0,
-   "at": "NGA",
-   "age": 0,
-   "run_date": "2026-12-19",
-   "source": "railyatri",
-   "note": ""
+  "22955": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   },
-  "20907": {
-   "delay": 13.0,
-   "at": "KIM",
-   "age": 0,
-   "run_date": "2026-12-19",
-   "source": "railyatri",
-   "note": ""
+  "22956": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "12971": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "22939": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "14311": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "20937": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   }
  }
 }
