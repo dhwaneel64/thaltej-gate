@@ -1,22 +1,70 @@
 {
- "fetched_at": "2026-12-20T10:28:06+05:30",
+ "fetched_at": "2026-12-20T16:10:31+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "19119": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Awaiting Update"
+  "22905": {
+   "delay": 0.0,
+   "at": "VG",
+   "age": 9,
+   "run_date": "2026-12-20",
+   "source": "railyatri",
+   "note": ""
   },
-  "22718": {
+  "22937": {
+   "delay": 0.0,
+   "at": "SR",
+   "age": 0,
+   "run_date": "2026-12-20",
+   "source": "railyatri",
+   "note": ""
+  },
+  "11463": {
+   "delay": 0.0,
+   "at": "BRGP",
+   "age": -1,
+   "run_date": "2026-12-20",
+   "source": "railyatri",
+   "note": ""
+  },
+  "94801": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Incorrect Start Day"
+   "note": "Train starts at 17:30"
+  },
+  "22959": {
+   "delay": 3.0,
+   "at": "ADD",
+   "age": 0,
+   "run_date": "2026-12-20",
+   "source": "railyatri",
+   "note": ""
+  },
+  "69185": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Train starts at 20:05"
+  },
+  "19218": {
+   "delay": 7.0,
+   "at": "AXA",
+   "age": 0,
+   "run_date": "2026-12-20",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22946": {
+   "delay": 9.0,
+   "at": "RJT",
+   "age": 1,
+   "run_date": "2026-12-20",
+   "source": "railyatri",
+   "note": ""
   }
  }
 }
