@@ -1,94 +1,46 @@
 {
- "fetched_at": "2026-12-22T06:31:00+05:30",
+ "fetched_at": "2026-12-22T13:02:30+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "19016": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 22:40"
+  "20685": {
+   "delay": 13.0,
+   "at": "VCN",
+   "age": 0,
+   "run_date": "2026-12-22",
+   "source": "railyatri",
+   "note": ""
   },
-  "19560": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Incorrect Start Day"
+  "12475": {
+   "delay": 0.0,
+   "at": "VNRD",
+   "age": 8,
+   "run_date": "2026-12-22",
+   "source": "railyatri",
+   "note": ""
   },
-  "11092": {
+  "22718": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Incorrect Start Day"
+   "note": "Train starts at 15:10"
   },
-  "22923": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
+  "19120": {
+   "delay": 6.0,
+   "at": "RA",
+   "age": -1,
+   "run_date": "2026-12-22",
+   "source": "railyatri",
+   "note": ""
   },
-  "69186": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
-  },
-  "11466": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
-  },
-  "20968": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
-  },
-  "12950": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
-  },
-  "22960": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
-  },
-  "22940": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
-  },
-  "94802": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
+  "16734": {
+   "delay": 2.0,
+   "at": "PDH",
+   "age": 0,
+   "run_date": "2026-12-22",
+   "source": "railyatri",
+   "note": ""
   }
  }
 }
