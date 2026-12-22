@@ -1,42 +1,58 @@
 {
- "fetched_at": "2026-12-22T13:02:30+05:30",
+ "fetched_at": "2026-12-22T20:48:14+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "20685": {
-   "delay": 13.0,
-   "at": "VCN",
-   "age": 0,
+  "19015": {
+   "delay": 21.0,
+   "at": "ADI",
+   "age": 12,
    "run_date": "2026-12-22",
    "source": "railyatri",
    "note": ""
   },
-  "12475": {
-   "delay": 0.0,
-   "at": "VNRD",
-   "age": 8,
+  "14312": {
+   "delay": 22.0,
+   "at": "DHG",
+   "age": 4,
    "run_date": "2026-12-22",
    "source": "railyatri",
    "note": ""
   },
-  "22718": {
+  "22957": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 15:10"
+   "note": "Train starts at 21:45"
   },
-  "19120": {
-   "delay": 6.0,
-   "at": "RA",
+  "12941": {
+   "delay": 18.0,
+   "at": "WC",
+   "age": 26,
+   "run_date": "2026-12-22",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19217": {
+   "delay": 1.0,
+   "at": "VDA",
+   "age": 5,
+   "run_date": "2026-12-22",
+   "source": "railyatri",
+   "note": ""
+  },
+  "12972": {
+   "delay": 16.0,
+   "at": "CDA",
    "age": -1,
    "run_date": "2026-12-22",
    "source": "railyatri",
    "note": ""
   },
-  "16734": {
-   "delay": 2.0,
-   "at": "PDH",
+  "20907": {
+   "delay": 25.0,
+   "at": "BH",
    "age": 0,
    "run_date": "2026-12-22",
    "source": "railyatri",
