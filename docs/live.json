@@ -1,35 +1,59 @@
 {
- "fetched_at": "2026-12-23T12:44:19+05:30",
+ "fetched_at": "2026-12-23T20:26:55+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "12477": {
+  "19015": {
    "delay": 0.0,
-   "at": "SR",
+   "at": "ADI",
    "age": 2,
    "run_date": "2026-12-23",
    "source": "railyatri",
    "note": ""
   },
-  "22718": {
+  "14312": {
+   "delay": 41.0,
+   "at": "DHNL",
+   "age": 6,
+   "run_date": "2026-12-23",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22957": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Incorrect Start Day"
+   "note": "Train starts at 21:45"
   },
-  "15636": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Incorrect Start Day"
+  "22926": {
+   "delay": 18.0,
+   "at": "KHC",
+   "age": 12,
+   "run_date": "2026-12-23",
+   "source": "railyatri",
+   "note": ""
   },
-  "19120": {
-   "delay": 20.0,
-   "at": "LMC",
+  "19217": {
+   "delay": 5.0,
+   "at": "BRC",
+   "age": 11,
+   "run_date": "2026-12-23",
+   "source": "railyatri",
+   "note": ""
+  },
+  "12972": {
+   "delay": 14.0,
+   "at": "KDI",
    "age": 3,
+   "run_date": "2026-12-23",
+   "source": "railyatri",
+   "note": ""
+  },
+  "20907": {
+   "delay": 15.0,
+   "at": "CCTA",
+   "age": 1,
    "run_date": "2026-12-23",
    "source": "railyatri",
    "note": ""
