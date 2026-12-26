@@ -1,43 +1,59 @@
 {
- "fetched_at": "2026-12-26T11:04:23+05:30",
+ "fetched_at": "2026-12-26T17:26:45+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "19119": {
-   "delay": 1.0,
-   "at": "GGM",
+  "11465": {
+   "delay": 0.0,
+   "at": "VG",
+   "age": 30,
+   "run_date": "2026-12-26",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22959": {
+   "delay": 12.0,
+   "at": "GER",
    "age": 0,
    "run_date": "2026-12-26",
    "source": "railyatri",
    "note": ""
   },
-  "12473": {
-   "delay": 24.0,
-   "at": "SIOB",
-   "age": 21,
-   "run_date": "2026-12-26",
-   "source": "railyatri",
-   "note": ""
-  },
-  "16614": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Incorrect Start Day"
-  },
-  "16337": {
+  "11087": {
    "delay": 0.0,
-   "at": "KHDI",
-   "age": 6,
+   "at": "LPR",
+   "age": 11,
    "run_date": "2026-12-26",
    "source": "railyatri",
    "note": ""
   },
-  "19120": {
+  "19218": {
    "delay": 6.0,
-   "at": "BKNG",
-   "age": -1,
+   "at": "CJR",
+   "age": 3,
+   "run_date": "2026-12-26",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22946": {
+   "delay": 2.0,
+   "at": "RA",
+   "age": 0,
+   "run_date": "2026-12-26",
+   "source": "railyatri",
+   "note": ""
+  },
+  "15667": {
+   "delay": 23.0,
+   "at": "RF",
+   "age": 4,
+   "run_date": "2026-12-26",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19015": {
+   "delay": 21.0,
+   "at": "PLJ",
+   "age": 11,
    "run_date": "2026-12-26",
    "source": "railyatri",
    "note": ""
