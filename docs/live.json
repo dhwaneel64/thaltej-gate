@@ -1,59 +1,67 @@
 {
- "fetched_at": "2026-12-26T17:26:45+05:30",
+ "fetched_at": "2026-12-26T22:58:02+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "11465": {
+  "22926": {
    "delay": 0.0,
-   "at": "VG",
-   "age": 30,
+   "at": "SBTF",
+   "age": 1,
    "run_date": "2026-12-26",
    "source": "railyatri",
    "note": ""
   },
-  "22959": {
-   "delay": 12.0,
-   "at": "GER",
-   "age": 0,
+  "19217": {
+   "delay": 1.0,
+   "at": "GGM",
+   "age": 1,
    "run_date": "2026-12-26",
    "source": "railyatri",
    "note": ""
   },
-  "11087": {
+  "12972": {
    "delay": 0.0,
-   "at": "LPR",
-   "age": 11,
+   "at": "SAU",
+   "age": 1,
    "run_date": "2026-12-26",
    "source": "railyatri",
    "note": ""
   },
-  "19218": {
-   "delay": 6.0,
-   "at": "CJR",
-   "age": 3,
-   "run_date": "2026-12-26",
-   "source": "railyatri",
-   "note": ""
-  },
-  "22946": {
-   "delay": 2.0,
-   "at": "RA",
-   "age": 0,
-   "run_date": "2026-12-26",
-   "source": "railyatri",
-   "note": ""
-  },
-  "15667": {
-   "delay": 23.0,
-   "at": "RF",
+  "20907": {
+   "delay": 1.0,
+   "at": "NEP",
    "age": 4,
    "run_date": "2026-12-26",
    "source": "railyatri",
    "note": ""
   },
-  "19015": {
+  "22990": {
    "delay": 21.0,
-   "at": "PLJ",
+   "at": "KDI",
+   "age": 1,
+   "run_date": "2026-12-26",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19255": {
+   "delay": 11.0,
+   "at": "MYG",
+   "age": 0,
+   "run_date": "2026-12-26",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22955": {
+   "delay": 20.0,
+   "at": "CCTA",
    "age": 11,
+   "run_date": "2026-12-26",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22956": {
+   "delay": 32.0,
+   "at": "BCOB",
+   "age": 7,
    "run_date": "2026-12-26",
    "source": "railyatri",
    "note": ""
