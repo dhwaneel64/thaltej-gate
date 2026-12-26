@@ -1,70 +1,78 @@
 {
- "fetched_at": "2026-12-26T22:58:02+05:30",
+ "fetched_at": "2026-12-27T02:31:47+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "22926": {
-   "delay": 0.0,
-   "at": "SBTF",
-   "age": 1,
-   "run_date": "2026-12-26",
-   "source": "railyatri",
-   "note": ""
+  "12971": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Train starts at 19:10"
   },
-  "19217": {
-   "delay": 1.0,
-   "at": "GGM",
-   "age": 1,
-   "run_date": "2026-12-26",
-   "source": "railyatri",
-   "note": ""
+  "22939": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Incorrect Start Day"
   },
-  "12972": {
-   "delay": 0.0,
-   "at": "SAU",
-   "age": 1,
-   "run_date": "2026-12-26",
-   "source": "railyatri",
-   "note": ""
+  "14311": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Incorrect Start Day"
   },
-  "20907": {
-   "delay": 1.0,
-   "at": "NEP",
-   "age": 4,
-   "run_date": "2026-12-26",
-   "source": "railyatri",
-   "note": ""
+  "20937": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   },
-  "22990": {
-   "delay": 21.0,
-   "at": "KDI",
-   "age": 1,
-   "run_date": "2026-12-26",
-   "source": "railyatri",
-   "note": ""
+  "20908": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   },
-  "19255": {
-   "delay": 11.0,
-   "at": "MYG",
-   "age": 0,
-   "run_date": "2026-12-26",
-   "source": "railyatri",
-   "note": ""
+  "22958": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   },
-  "22955": {
-   "delay": 20.0,
-   "at": "CCTA",
-   "age": 11,
-   "run_date": "2026-12-26",
-   "source": "railyatri",
-   "note": ""
+  "22945": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   },
-  "22956": {
-   "delay": 32.0,
-   "at": "BCOB",
-   "age": 7,
-   "run_date": "2026-12-26",
-   "source": "railyatri",
-   "note": ""
+  "22925": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
+  },
+  "12906": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "no live data"
   }
  }
 }
