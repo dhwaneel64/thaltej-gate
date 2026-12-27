@@ -1,22 +1,70 @@
 {
- "fetched_at": "2026-12-27T12:21:17+05:30",
+ "fetched_at": "2026-12-27T19:44:11+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "22718": {
+  "22946": {
+   "delay": 2.0,
+   "at": "ABD",
+   "age": 3,
+   "run_date": "2026-12-27",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19015": {
+   "delay": 8.0,
+   "at": "KANJ",
+   "age": 0,
+   "run_date": "2026-12-27",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22957": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Train starts at 21:45"
+  },
+  "22964": {
+   "delay": 16.0,
+   "at": "BTD",
+   "age": 12,
+   "run_date": "2026-12-27",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22926": {
+   "delay": 6.0,
+   "at": "PDH",
+   "age": 7,
+   "run_date": "2026-12-27",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19217": {
+   "delay": 24.0,
+   "at": "NIU",
+   "age": 6,
+   "run_date": "2026-12-27",
+   "source": "railyatri",
+   "note": ""
+  },
+  "12972": {
+   "delay": 7.0,
+   "at": "ALMR",
+   "age": 0,
+   "run_date": "2026-12-27",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22970": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
    "note": "Incorrect Start Day"
-  },
-  "19120": {
-   "delay": 9.0,
-   "at": "DL",
-   "age": 0,
-   "run_date": "2026-12-27",
-   "source": "railyatri",
-   "note": ""
   }
  }
 }
