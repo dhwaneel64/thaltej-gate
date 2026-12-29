@@ -1,24 +1,16 @@
 {
- "fetched_at": "2026-12-29T02:28:43+05:30",
+ "fetched_at": "2026-12-29T09:03:35+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "12971": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 19:10"
+  "20968": {
+   "delay": 0.0,
+   "at": "GGM",
+   "age": 0,
+   "run_date": "2026-12-29",
+   "source": "railyatri",
+   "note": ""
   },
-  "20908": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 22:40"
-  },
-  "19270": {
+  "12950": {
    "delay": null,
    "at": null,
    "age": null,
@@ -26,21 +18,45 @@
    "source": null,
    "note": "Incorrect Start Day"
   },
-  "22958": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
+  "22960": {
+   "delay": 0.0,
+   "at": "VGDC",
+   "age": 1,
+   "run_date": "2026-12-29",
+   "source": "railyatri",
+   "note": ""
   },
-  "22945": {
+  "22940": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "no live data"
+   "note": "Incorrect Start Day"
+  },
+  "94802": {
+   "delay": 29.0,
+   "at": "DVY",
+   "age": 41,
+   "run_date": "2026-12-29",
+   "source": "railyatri",
+   "note": ""
+  },
+  "19119": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Train starts at 10:20"
+  },
+  "12476": {
+   "delay": null,
+   "at": null,
+   "age": null,
+   "run_date": null,
+   "source": null,
+   "note": "Incorrect Start Day"
   }
  }
 }
