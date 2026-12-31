@@ -1,54 +1,86 @@
 {
- "fetched_at": "2026-12-31T14:35:38+05:30",
+ "fetched_at": "2026-12-31T22:41:00+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "16333": {
-   "delay": 1.0,
+  "22926": {
+   "delay": 14.0,
    "at": "CE",
    "age": 1,
    "run_date": "2026-12-31",
    "source": "railyatri",
    "note": ""
   },
-  "19120": {
-   "delay": 0.0,
+  "19217": {
+   "delay": 12.0,
+   "at": "ADI",
+   "age": 17,
+   "run_date": "2026-12-31",
+   "source": "railyatri",
+   "note": ""
+  },
+  "12972": {
+   "delay": 15.0,
    "at": "VGDC",
-   "age": 18,
+   "age": 8,
    "run_date": "2026-12-31",
    "source": "railyatri",
    "note": ""
   },
-  "12905": {
-   "delay": 3.0,
-   "at": "WKRC",
-   "age": 34,
+  "20938": {
+   "delay": 0.0,
+   "at": "KHDB",
+   "age": 0,
    "run_date": "2026-12-31",
    "source": "railyatri",
    "note": ""
   },
-  "11463": {
-   "delay": 2.0,
-   "at": "RJT",
-   "age": 31,
+  "20907": {
+   "delay": 10.0,
+   "at": "UTD",
+   "age": 0,
    "run_date": "2026-12-31",
    "source": "railyatri",
    "note": ""
   },
-  "94801": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 17:30"
+  "22990": {
+   "delay": 9.0,
+   "at": "KDI",
+   "age": 0,
+   "run_date": "2026-12-31",
+   "source": "railyatri",
+   "note": ""
   },
-  "22959": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 15:50"
+  "19255": {
+   "delay": 22.0,
+   "at": "NIU",
+   "age": 0,
+   "run_date": "2026-12-31",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22955": {
+   "delay": 16.0,
+   "at": "AKV",
+   "age": 6,
+   "run_date": "2026-12-31",
+   "source": "railyatri",
+   "note": ""
+  },
+  "22956": {
+   "delay": 22.0,
+   "at": "CHIB",
+   "age": 4,
+   "run_date": "2026-12-31",
+   "source": "railyatri",
+   "note": ""
+  },
+  "20910": {
+   "delay": 0.0,
+   "at": "KHDI",
+   "age": 0,
+   "run_date": "2026-12-31",
+   "source": "railyatri",
+   "note": ""
   }
  }
 }
