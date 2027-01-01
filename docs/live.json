@@ -1,70 +1,62 @@
 {
- "fetched_at": "2027-01-01T04:10:18+05:30",
+ "fetched_at": "2027-01-01T08:45:46+05:30",
  "horizon_hours": 4.0,
  "delays": {
-  "19269": {
+  "69186": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 19:45"
+   "note": "Important Alert"
   },
-  "20908": {
+  "11464": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "Train starts at 22:40"
+   "note": "Incorrect Start Day"
   },
-  "22958": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "Train starts at 21:50"
+  "19568": {
+   "delay": 4.0,
+   "at": "CE",
+   "age": -1,
+   "run_date": "2027-01-01",
+   "source": "railyatri",
+   "note": ""
   },
-  "22945": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
+  "22960": {
+   "delay": 0.0,
+   "at": "SR",
+   "age": 0,
+   "run_date": "2027-01-01",
+   "source": "railyatri",
+   "note": ""
   },
-  "22925": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
+  "94802": {
+   "delay": 11.0,
+   "at": "CUL",
+   "age": 12,
+   "run_date": "2027-01-01",
+   "source": "railyatri",
+   "note": ""
   },
-  "19016": {
+  "19119": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "no live data"
+   "note": "Train starts at 10:20"
   },
-  "16338": {
+  "12474": {
    "delay": null,
    "at": null,
    "age": null,
    "run_date": null,
    "source": null,
-   "note": "no live data"
-  },
-  "11088": {
-   "delay": null,
-   "at": null,
-   "age": null,
-   "run_date": null,
-   "source": null,
-   "note": "no live data"
+   "note": "Incorrect Start Day"
   }
  }
 }
